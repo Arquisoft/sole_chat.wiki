@@ -1,4 +1,4 @@
-# Laboratory 1
+# Laboratory 2
 This first laboratory session was held on Monday 11th February 2019 and the following members of the group attended:
 
 * Emilio Cortina Labra
@@ -7,6 +7,7 @@ This first laboratory session was held on Monday 11th February 2019 and the foll
 * Javier García Bermúdez
 * Ana Junquera Méndez
 * Nuria San Emeterio Rodríguez
+
 The main issues regarding the project were discussed and some decisions were taken, which I will explain in detail below.
 
 ## Document the start of the project
