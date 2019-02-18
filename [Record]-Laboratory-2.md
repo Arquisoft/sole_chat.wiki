@@ -1,5 +1,5 @@
 # Laboratory 2
-This first laboratory session was held on Monday 11th February 2019 and the following members of the group attended:
+This laboratory session was held on Monday 11th February 2019 and the following members of the group attended:
 
 * Emilio Cortina Labra
 * Pablo Fernández Peláez
