@@ -18,4 +18,5 @@ This week we will work in the following issues:
 * Completing the documentation.
 * Investigating RDF.
 * Continuing coding.
-* Configuring Travis
+* Configuring Travis.
+* Write tests.
