@@ -1,4 +1,4 @@
-# Laboratory 6
+# Laboratory 7
 This laboratory session was held on Monday 18th March 2019 and the following members of the group attended:
 
 * Emilio Cortina Labra
